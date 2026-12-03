@@ -1,30 +1,63 @@
     body {
-        background-color: lightsteelblue;
+        background-image: url('Gemini_Generated_Image_fo76mhfo76mhfo76.jpg');
+        background-repeat: no-repeat;
+        background-size: cover;
     }
     
-    p {
-        text-align: justify;
-        color: blue;
-    }
 
-   h1 {text-align: center;
-        color: red;
-        background-color: blue;
-    }
-    
-    h2 {
+   h1 { 
         text-align: center;
         color: red;
-        background-color: blue;
+        background-color: darkblue;
+        width: 700px;
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 50px;
+    }
+    
+
+    
+    
+    .cim {
+        font-weight: bold;
+        text-align: center;
+        font-size: 32px;
     }
 
     img {
         height: 160px;
     }
 
-    .nagybetu-kiemelt {
+    .logo {
         font-size: 32px;
         font-weight: bold;
+        border: 2px solid black;
+        margin-left: auto;
+        margin-right: auto;
+        text-align: center;
+        width: 900px;
+        background-color: darkgray;
+        margin-bottom: 30px;
+    }
+
+
+    #wikipedia {
+        float: left;
+        height: 160px;
+        margin-right: 10px;
+    }
+
+    .nba {
+        border: 2px solid black;
+        margin-left: auto;
+        margin-right: auto;
+        text-align: center;
+        width: 900px;
+        background-color: darkgray;
+        height: 250px;
+        text-align: justify;
+        padding: 20px;
+        font-size: 18px;
     }
 
     .piros-dolt {
